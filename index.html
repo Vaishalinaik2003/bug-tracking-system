@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug tracking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Bug Tracking System</h1>
+
+<div class="container">
+    <h2>Add New Bug</h2>
+
+
+    <div class="form-row">
+    <label><strong>Bug <Title></Title>:</strong></label>
+    <input type = "text" id="bugTitle" placeholder="BugTitle">
+    </div>
+
+
+    <div class="form-row">
+        <label><strong> Description:</strong></label>
+    <textarea id="bugDesc" placeholder="Bug Description"></textarea>
+    </div>
+   
+   
+    <div class="form-row">
+        <label><strong>Priority:</strong></label>
+    <select id="priority">
+        <option value="High">High</option>
+        <option value="Medium">Midium</option>
+        <option value="Low">Low</option>
+    </select>
+    </div>
+    
+    <div class="form-row">
+        <label><strong>Status:</strong></label>
+    <select id="status">
+        <option value="Open">Open</option>
+        <option value="Closed">Closed</option>
+    </select>
+    </div>
+
+    
+
+    <button onclick="addBug()">AddBug</button>
+
+</div>
+<table>
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="bugList"></tbody>
+</table>
+<script src="script.js"></script>
+    
+</body>
+</html>
